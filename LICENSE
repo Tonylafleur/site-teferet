@@ -1,0 +1,42 @@
+### **6. `.gitignore`**
+```gitignore
+# Dependencies
+/vendor/
+/composer.lock
+
+# Environment
+/.env
+/.env.localS
+/.env.production
+
+# Logs
+/logs/*
+*.log
+
+# Uploads
+/public/uploads/*
+
+# System
+.DS_Store
+Thumbs.db
+
+# IDE
+/.vscode/
+/.idea/
+*.swp
+*.swo
+
+# Temporary files
+/tmp/
+/cache/
+
+# OS
+*.DS_Store
+._*
+
+# Backup files
+*.backup
+*.bak
+
+# Runtime data
+/sessions/

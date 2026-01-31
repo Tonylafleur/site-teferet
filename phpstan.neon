@@ -1,0 +1,19 @@
+parameters:
+  level: 5
+  autoload_directories:
+    - app
+    - public
+  autoload_files:
+    - vendor/autoload.php
+  paths:
+    - app
+    - public
+  
+  # Ignorer les erreurs de classes chargées dynamiquement via Composer
+  ignoreErrors:
+    # Monolog - chargé via composer autoloader
+    - '#^Undefined class Monolog#'
+    # Dotenv - chargé via composer autoloader
+    - '#^Undefined class Dotenv#'
+    # Constantes conditionnelles
+    - '#^Undefined constant (DB_HOST|DB_NAME|DB_USER|DB_PASS|SITE_URL)#'

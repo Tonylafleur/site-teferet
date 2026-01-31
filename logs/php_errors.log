@@ -1,0 +1,940 @@
+[27-Nov-2025 14:23:45 Europe/Paris] PHP Warning:  Undefined array key "REQUEST_URI" in C:\xampp\htdocs\teferet-cosmetiques\public\index.php on line 171
+[27-Nov-2025 14:23:45 Europe/Paris] PHP Deprecated:  parse_url(): Passing null to parameter #1 ($url) of type string is deprecated in C:\xampp\htdocs\teferet-cosmetiques\public\index.php on line 171
+[27-Nov-2025 14:23:45 Europe/Paris] PHP Warning:  Undefined array key "REQUEST_METHOD" in C:\xampp\htdocs\teferet-cosmetiques\public\index.php on line 172
+[27-Nov-2025 14:23:45 Europe/Paris] PHP Warning:  Undefined variable $categories in C:\xampp\htdocs\teferet-cosmetiques\app\views\home\index.php on line 90
+[27-Nov-2025 14:23:45 Europe/Paris] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\teferet-cosmetiques\app\views\home\index.php on line 90
+[27-Nov-2025 14:23:45 Europe/Paris] PHP Warning:  Undefined variable $featuredProducts in C:\xampp\htdocs\teferet-cosmetiques\app\views\home\index.php on line 106
+[27-Nov-2025 14:23:45 Europe/Paris] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\teferet-cosmetiques\app\views\home\index.php on line 106
+[27-Nov-2025 14:41:00 Europe/Paris] [DEBUG] legacy controller file: C:\xampp\htdocs\teferet-cosmetiques\public/../app/controllers/HomeController.php exists=yes
+[27-Nov-2025 14:41:00 Europe/Paris] [DEBUG] checking controller class_exists: Teferet\Controllers\HomeController => no
+[27-Nov-2025 14:41:00 Europe/Paris] [DEBUG] checking controller class_exists: HomeController => yes
+[27-Nov-2025 14:41:00 Europe/Paris] PHP Warning:  Undefined array key "essence" in C:\xampp\htdocs\teferet-cosmetiques\app\views\home\index.php on line 111
+[27-Nov-2025 14:41:00 Europe/Paris] PHP Warning:  Undefined array key "weight" in C:\xampp\htdocs\teferet-cosmetiques\app\views\home\index.php on line 112
+[27-Nov-2025 14:41:00 Europe/Paris] [ERROR] Erreur contrôleur: Call to undefined function formatPrice() in C:\xampp\htdocs\teferet-cosmetiques\app\views\home\index.php:113
+[27-Nov-2025 14:41:00 Europe/Paris] PHP Warning:  Undefined variable $categories in C:\xampp\htdocs\teferet-cosmetiques\app\views\home\index.php on line 90
+[27-Nov-2025 14:41:00 Europe/Paris] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\teferet-cosmetiques\app\views\home\index.php on line 90
+[27-Nov-2025 14:41:00 Europe/Paris] PHP Warning:  Undefined variable $featuredProducts in C:\xampp\htdocs\teferet-cosmetiques\app\views\home\index.php on line 106
+[27-Nov-2025 14:41:00 Europe/Paris] PHP Warning:  foreach() argument must be of type array|object, null given in C:\xampp\htdocs\teferet-cosmetiques\app\views\home\index.php on line 106
+[27-Nov-2025 14:43:05 Europe/Paris] [DEBUG] legacy controller file: C:\xampp\htdocs\teferet-cosmetiques\public/../app/controllers/HomeController.php exists=yes
+[27-Nov-2025 14:43:05 Europe/Paris] [DEBUG] checking controller class_exists: Teferet\Controllers\HomeController => no
+[27-Nov-2025 14:43:05 Europe/Paris] [DEBUG] checking controller class_exists: HomeController => yes
+[27-Nov-2025 14:43:05 Europe/Paris] PHP Warning:  Undefined array key "essence" in C:\xampp\htdocs\teferet-cosmetiques\app\views\home\index.php on line 111
+[27-Nov-2025 14:43:05 Europe/Paris] PHP Warning:  Undefined array key "weight" in C:\xampp\htdocs\teferet-cosmetiques\app\views\home\index.php on line 112
+[27-Nov-2025 14:43:05 Europe/Paris] [ERROR] Erreur contrôleur: Call to undefined function formatPrice() in C:\xampp\htdocs\teferet-cosmetiques\app\views\home\index.php:113
+[27-Nov-2025 14:54:41 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:54:41 Europe/Paris] [DEBUG] legacy controller file: C:\xampp\htdocs\teferet-cosmetiques\public/../app/controllers/HomeController.php exists=yes
+[27-Nov-2025 14:54:41 Europe/Paris] [DEBUG] checking controller class_exists: Teferet\Controllers\HomeController => no
+[27-Nov-2025 14:54:41 Europe/Paris] [DEBUG] checking controller class_exists: HomeController => yes
+[27-Nov-2025 14:54:41 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:54:41 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:54:41 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:54:41 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:54:41 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:54:41 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:54:41 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:54:41 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:54:41 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:54:41 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:54:41 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:54:44 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:08 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:08 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:08 Europe/Paris] [DEBUG] legacy controller file: C:\xampp\htdocs\teferet-cosmetiques\public/../app/controllers/HomeController.php exists=yes
+[27-Nov-2025 14:55:08 Europe/Paris] [DEBUG] checking controller class_exists: Teferet\Controllers\HomeController => no
+[27-Nov-2025 14:55:08 Europe/Paris] [DEBUG] checking controller class_exists: HomeController => yes
+[27-Nov-2025 14:55:08 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:08 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:08 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:08 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:08 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:08 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:08 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:08 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:08 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:08 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:08 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:14 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:22 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:22 Europe/Paris] [DEBUG] legacy controller file: C:\xampp\htdocs\teferet-cosmetiques\public/../app/controllers/HomeController.php exists=yes
+[27-Nov-2025 14:55:22 Europe/Paris] [DEBUG] checking controller class_exists: Teferet\Controllers\HomeController => no
+[27-Nov-2025 14:55:22 Europe/Paris] [DEBUG] checking controller class_exists: HomeController => yes
+[27-Nov-2025 14:55:22 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:22 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:22 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:22 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:22 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:22 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:22 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:22 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:22 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:22 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:22 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:40 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:45 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:45 Europe/Paris] [DEBUG] legacy controller file: C:\xampp\htdocs\teferet-cosmetiques\public/../app/controllers/HomeController.php exists=yes
+[27-Nov-2025 14:55:45 Europe/Paris] [DEBUG] checking controller class_exists: Teferet\Controllers\HomeController => no
+[27-Nov-2025 14:55:45 Europe/Paris] [DEBUG] checking controller class_exists: HomeController => yes
+[27-Nov-2025 14:55:45 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:45 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:45 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:45 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:45 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:45 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:45 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:45 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:45 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:45 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:45 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:49 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:52 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:52 Europe/Paris] [DEBUG] legacy controller file: C:\xampp\htdocs\teferet-cosmetiques\public/../app/controllers/HomeController.php exists=yes
+[27-Nov-2025 14:55:52 Europe/Paris] [DEBUG] checking controller class_exists: Teferet\Controllers\HomeController => no
+[27-Nov-2025 14:55:52 Europe/Paris] [DEBUG] checking controller class_exists: HomeController => yes
+[27-Nov-2025 14:55:52 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:52 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:52 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:52 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:52 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:52 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:52 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:52 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:52 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:52 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:52 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:56 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:59 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:59 Europe/Paris] [DEBUG] legacy controller file: C:\xampp\htdocs\teferet-cosmetiques\public/../app/controllers/HomeController.php exists=yes
+[27-Nov-2025 14:55:59 Europe/Paris] [DEBUG] checking controller class_exists: Teferet\Controllers\HomeController => no
+[27-Nov-2025 14:55:59 Europe/Paris] [DEBUG] checking controller class_exists: HomeController => yes
+[27-Nov-2025 14:55:59 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:59 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:59 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:59 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:59 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:59 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:59 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:59 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:59 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:59 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:55:59 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:56:06 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:56:08 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:56:08 Europe/Paris] [DEBUG] legacy controller file: C:\xampp\htdocs\teferet-cosmetiques\public/../app/controllers/HomeController.php exists=yes
+[27-Nov-2025 14:56:08 Europe/Paris] [DEBUG] checking controller class_exists: Teferet\Controllers\HomeController => no
+[27-Nov-2025 14:56:08 Europe/Paris] [DEBUG] checking controller class_exists: HomeController => yes
+[27-Nov-2025 14:56:09 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:56:09 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:56:09 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:56:09 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:56:09 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:56:09 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:56:09 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:56:09 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:56:09 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:56:09 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:56:09 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:56:57 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:56:57 Europe/Paris] [DEBUG] legacy controller file: C:\xampp\htdocs\teferet-cosmetiques\public/../app/controllers/HomeController.php exists=yes
+[27-Nov-2025 14:56:57 Europe/Paris] [DEBUG] checking controller class_exists: Teferet\Controllers\HomeController => no
+[27-Nov-2025 14:56:57 Europe/Paris] [DEBUG] checking controller class_exists: HomeController => yes
+[27-Nov-2025 14:56:58 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:56:58 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:56:58 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:56:58 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:56:58 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:56:58 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:56:58 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:56:58 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:56:58 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:56:58 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:56:58 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:57:00 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:57:03 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:57:03 Europe/Paris] [DEBUG] legacy controller file: C:\xampp\htdocs\teferet-cosmetiques\public/../app/controllers/HomeController.php exists=yes
+[27-Nov-2025 14:57:03 Europe/Paris] [DEBUG] checking controller class_exists: Teferet\Controllers\HomeController => no
+[27-Nov-2025 14:57:03 Europe/Paris] [DEBUG] checking controller class_exists: HomeController => yes
+[27-Nov-2025 14:57:03 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:57:03 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:57:03 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:57:03 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:57:03 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:57:03 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:57:03 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:57:03 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:57:03 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:57:03 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[27-Nov-2025 14:57:03 Europe/Berlin] [DEBUG] helpers loaded: C:\xampp\htdocs\teferet-cosmetiques\public/../app/utils/helpers.php
+[10-Dec-2025 19:31:44 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[10-Dec-2025 19:32:02 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[10-Dec-2025 20:09:45 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[10-Dec-2025 20:33:07 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[10-Dec-2025 20:33:48 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[10-Dec-2025 23:30:07 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[10-Dec-2025 23:35:22 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[10-Dec-2025 23:35:22 Europe/Paris] PHP Warning:  include(C:\xampp\htdocs\teferet-cosmetiques\app\views\admin/../partials/header.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\statistics.php on line 29
+[10-Dec-2025 23:35:22 Europe/Paris] PHP Warning:  include(): Failed opening 'C:\xampp\htdocs\teferet-cosmetiques\app\views\admin/../partials/header.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\statistics.php on line 29
+[10-Dec-2025 23:35:22 Europe/Paris] PHP Warning:  include(C:\xampp\htdocs\teferet-cosmetiques\app\views\admin/../partials/sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\statistics.php on line 32
+[10-Dec-2025 23:35:22 Europe/Paris] PHP Warning:  include(): Failed opening 'C:\xampp\htdocs\teferet-cosmetiques\app\views\admin/../partials/sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\statistics.php on line 32
+[10-Dec-2025 23:35:22 Europe/Paris] PHP Warning:  Undefined variable $monthlyRevenue in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\statistics.php on line 122
+[10-Dec-2025 23:35:22 Europe/Paris] PHP Warning:  Undefined variable $bestSellers in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\statistics.php on line 123
+[10-Dec-2025 23:39:32 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[10-Dec-2025 23:39:32 Europe/Paris] PHP Warning:  Undefined array key "user" in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\header.php on line 61
+[10-Dec-2025 23:39:32 Europe/Paris] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\header.php on line 61
+[10-Dec-2025 23:39:32 Europe/Paris] PHP Warning:  Undefined array key "user" in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\header.php on line 61
+[10-Dec-2025 23:39:32 Europe/Paris] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\header.php on line 61
+[10-Dec-2025 23:39:32 Europe/Paris] PHP Warning:  Undefined array key "user" in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\header.php on line 62
+[10-Dec-2025 23:39:32 Europe/Paris] PHP Warning:  Trying to access array offset on value of type null in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\header.php on line 62
+[10-Dec-2025 23:39:32 Europe/Paris] PHP Fatal error:  Uncaught Error: Call to undefined function generateCsrfToken() in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\header.php:73
+Stack trace:
+#0 C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\statistics.php(29): include()
+#1 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(332): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(300): displayView('admin/statistic...', Array, NULL)
+#3 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(191): routeRequest('admin/statistic...', 'GET', Array, NULL)
+#4 {main}
+  thrown in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\header.php on line 73
+[10-Dec-2025 23:48:00 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[10-Dec-2025 23:48:00 Europe/Paris] PHP Fatal error:  Uncaught Error: Using $this when not in object context in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php:23
+Stack trace:
+#0 C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\statistics.php(32): include()
+#1 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(332): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(300): displayView('admin/statistic...', Array, NULL)
+#3 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(191): routeRequest('admin/statistic...', 'GET', Array, NULL)
+#4 {main}
+  thrown in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php on line 23
+[10-Dec-2025 23:48:42 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[10-Dec-2025 23:48:42 Europe/Paris] PHP Fatal error:  Uncaught Error: Using $this when not in object context in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php:23
+Stack trace:
+#0 C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\statistics.php(32): include()
+#1 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(332): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(300): displayView('admin/statistic...', Array, NULL)
+#3 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(191): routeRequest('admin/statistic...', 'GET', Array, NULL)
+#4 {main}
+  thrown in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php on line 23
+[10-Dec-2025 23:49:28 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[10-Dec-2025 23:49:28 Europe/Paris] PHP Fatal error:  Uncaught Error: Using $this when not in object context in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php:23
+Stack trace:
+#0 C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\statistics.php(32): include()
+#1 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(332): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(300): displayView('admin/statistic...', Array, NULL)
+#3 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(191): routeRequest('admin/statistic...', 'GET', Array, NULL)
+#4 {main}
+  thrown in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php on line 23
+[10-Dec-2025 23:49:29 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[10-Dec-2025 23:49:29 Europe/Paris] PHP Fatal error:  Uncaught Error: Using $this when not in object context in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php:23
+Stack trace:
+#0 C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\statistics.php(32): include()
+#1 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(332): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(300): displayView('admin/statistic...', Array, NULL)
+#3 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(191): routeRequest('admin/statistic...', 'GET', Array, NULL)
+#4 {main}
+  thrown in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php on line 23
+[10-Dec-2025 23:49:34 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[10-Dec-2025 23:49:34 Europe/Paris] PHP Warning:  include(C:\xampp\htdocs\teferet-cosmetiques\app\views\admin/../partials/header.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\dashboard.php on line 12
+[10-Dec-2025 23:49:34 Europe/Paris] PHP Warning:  include(): Failed opening 'C:\xampp\htdocs\teferet-cosmetiques\app\views\admin/../partials/header.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\dashboard.php on line 12
+[10-Dec-2025 23:49:34 Europe/Paris] PHP Warning:  include(C:\xampp\htdocs\teferet-cosmetiques\app\views\admin/../partials/sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\dashboard.php on line 15
+[10-Dec-2025 23:49:34 Europe/Paris] PHP Warning:  include(): Failed opening 'C:\xampp\htdocs\teferet-cosmetiques\app\views\admin/../partials/sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\dashboard.php on line 15
+[10-Dec-2025 23:49:37 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[10-Dec-2025 23:49:37 Europe/Paris] PHP Fatal error:  Uncaught Error: Using $this when not in object context in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php:23
+Stack trace:
+#0 C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\statistics.php(32): include()
+#1 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(332): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(300): displayView('admin/statistic...', Array, NULL)
+#3 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(191): routeRequest('admin/statistic...', 'GET', Array, NULL)
+#4 {main}
+  thrown in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php on line 23
+[10-Dec-2025 23:49:40 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[10-Dec-2025 23:49:40 Europe/Paris] PHP Warning:  include(app/views/admin/partials/header.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\orders.php on line 11
+[10-Dec-2025 23:49:40 Europe/Paris] PHP Warning:  include(): Failed opening 'app/views/admin/partials/header.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\orders.php on line 11
+[10-Dec-2025 23:49:40 Europe/Paris] PHP Warning:  include(app/views/admin/partials/sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\orders.php on line 14
+[10-Dec-2025 23:49:40 Europe/Paris] PHP Warning:  include(): Failed opening 'app/views/admin/partials/sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\orders.php on line 14
+[10-Dec-2025 23:49:40 Europe/Paris] PHP Warning:  Undefined variable $totalOrders in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\orders.php on line 20
+[10-Dec-2025 23:49:40 Europe/Paris] PHP Warning:  include(app/views/admin/partials/flash-messages.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\orders.php on line 30
+[10-Dec-2025 23:49:40 Europe/Paris] PHP Warning:  include(): Failed opening 'app/views/admin/partials/flash-messages.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\orders.php on line 30
+[10-Dec-2025 23:49:42 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[10-Dec-2025 23:49:42 Europe/Paris] PHP Fatal error:  Uncaught Error: Using $this when not in object context in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php:23
+Stack trace:
+#0 C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\statistics.php(32): include()
+#1 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(332): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(300): displayView('admin/statistic...', Array, NULL)
+#3 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(191): routeRequest('admin/statistic...', 'GET', Array, NULL)
+#4 {main}
+  thrown in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php on line 23
+[10-Dec-2025 23:51:09 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[10-Dec-2025 23:51:09 Europe/Paris] PHP Warning:  include(C:\xampp\htdocs\teferet-cosmetiques\app\views\admin/../partials/header.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\dashboard.php on line 12
+[10-Dec-2025 23:51:09 Europe/Paris] PHP Warning:  include(): Failed opening 'C:\xampp\htdocs\teferet-cosmetiques\app\views\admin/../partials/header.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\dashboard.php on line 12
+[10-Dec-2025 23:51:09 Europe/Paris] PHP Warning:  include(C:\xampp\htdocs\teferet-cosmetiques\app\views\admin/../partials/sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\dashboard.php on line 15
+[10-Dec-2025 23:51:09 Europe/Paris] PHP Warning:  include(): Failed opening 'C:\xampp\htdocs\teferet-cosmetiques\app\views\admin/../partials/sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\dashboard.php on line 15
+[10-Dec-2025 23:56:06 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[10-Dec-2025 23:56:06 Europe/Paris] PHP Warning:  include(C:\xampp\htdocs\teferet-cosmetiques\app\views\admin/../partials/header.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\dashboard.php on line 12
+[10-Dec-2025 23:56:06 Europe/Paris] PHP Warning:  include(): Failed opening 'C:\xampp\htdocs\teferet-cosmetiques\app\views\admin/../partials/header.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\dashboard.php on line 12
+[10-Dec-2025 23:56:06 Europe/Paris] PHP Warning:  include(C:\xampp\htdocs\teferet-cosmetiques\app\views\admin/../partials/sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\dashboard.php on line 15
+[10-Dec-2025 23:56:06 Europe/Paris] PHP Warning:  include(): Failed opening 'C:\xampp\htdocs\teferet-cosmetiques\app\views\admin/../partials/sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\dashboard.php on line 15
+[10-Dec-2025 23:56:08 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[10-Dec-2025 23:56:08 Europe/Paris] PHP Fatal error:  Uncaught Error: Using $this when not in object context in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php:27
+Stack trace:
+#0 C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\statistics.php(32): include()
+#1 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(332): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(300): displayView('admin/statistic...', Array, NULL)
+#3 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(191): routeRequest('admin/statistic...', 'GET', Array, NULL)
+#4 {main}
+  thrown in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php on line 27
+[10-Dec-2025 23:56:10 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[10-Dec-2025 23:56:10 Europe/Paris] PHP Fatal error:  Uncaught Error: Using $this when not in object context in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php:27
+Stack trace:
+#0 C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\statistics.php(32): include()
+#1 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(332): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(300): displayView('admin/statistic...', Array, NULL)
+#3 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(191): routeRequest('admin/statistic...', 'GET', Array, NULL)
+#4 {main}
+  thrown in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php on line 27
+[10-Dec-2025 23:56:12 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[10-Dec-2025 23:56:12 Europe/Paris] PHP Fatal error:  Uncaught Error: Using $this when not in object context in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php:27
+Stack trace:
+#0 C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\statistics.php(32): include()
+#1 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(332): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(300): displayView('admin/statistic...', Array, NULL)
+#3 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(191): routeRequest('admin/statistic...', 'GET', Array, NULL)
+#4 {main}
+  thrown in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php on line 27
+[10-Dec-2025 23:56:14 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[10-Dec-2025 23:56:14 Europe/Paris] PHP Warning:  include(C:\xampp\htdocs\teferet-cosmetiques\app\views\admin/../partials/header.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\dashboard.php on line 12
+[10-Dec-2025 23:56:14 Europe/Paris] PHP Warning:  include(): Failed opening 'C:\xampp\htdocs\teferet-cosmetiques\app\views\admin/../partials/header.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\dashboard.php on line 12
+[10-Dec-2025 23:56:14 Europe/Paris] PHP Warning:  include(C:\xampp\htdocs\teferet-cosmetiques\app\views\admin/../partials/sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\dashboard.php on line 15
+[10-Dec-2025 23:56:14 Europe/Paris] PHP Warning:  include(): Failed opening 'C:\xampp\htdocs\teferet-cosmetiques\app\views\admin/../partials/sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\dashboard.php on line 15
+[10-Dec-2025 23:59:09 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[10-Dec-2025 23:59:09 Europe/Paris] PHP Fatal error:  Uncaught Error: Using $this when not in object context in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php:27
+Stack trace:
+#0 C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\dashboard.php(16): include()
+#1 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(332): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(300): displayView('admin/dashboard', Array, NULL)
+#3 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(191): routeRequest('admin/dashboard', 'GET', Array, NULL)
+#4 {main}
+  thrown in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php on line 27
+[10-Dec-2025 23:59:14 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[10-Dec-2025 23:59:14 Europe/Paris] PHP Warning:  include(app/views/admin/partials/header.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\orders.php on line 11
+[10-Dec-2025 23:59:14 Europe/Paris] PHP Warning:  include(): Failed opening 'app/views/admin/partials/header.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\orders.php on line 11
+[10-Dec-2025 23:59:14 Europe/Paris] PHP Warning:  include(app/views/admin/partials/sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\orders.php on line 14
+[10-Dec-2025 23:59:14 Europe/Paris] PHP Warning:  include(): Failed opening 'app/views/admin/partials/sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\orders.php on line 14
+[10-Dec-2025 23:59:14 Europe/Paris] PHP Warning:  Undefined variable $totalOrders in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\orders.php on line 20
+[10-Dec-2025 23:59:14 Europe/Paris] PHP Warning:  include(app/views/admin/partials/flash-messages.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\orders.php on line 30
+[10-Dec-2025 23:59:14 Europe/Paris] PHP Warning:  include(): Failed opening 'app/views/admin/partials/flash-messages.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\orders.php on line 30
+[11-Dec-2025 00:00:40 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[11-Dec-2025 00:00:40 Europe/Paris] PHP Warning:  include(app/views/admin/partials/header.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\orders.php on line 11
+[11-Dec-2025 00:00:40 Europe/Paris] PHP Warning:  include(): Failed opening 'app/views/admin/partials/header.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\orders.php on line 11
+[11-Dec-2025 00:00:40 Europe/Paris] PHP Warning:  include(app/views/admin/partials/sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\orders.php on line 14
+[11-Dec-2025 00:00:40 Europe/Paris] PHP Warning:  include(): Failed opening 'app/views/admin/partials/sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\orders.php on line 14
+[11-Dec-2025 00:00:40 Europe/Paris] PHP Warning:  Undefined variable $totalOrders in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\orders.php on line 20
+[11-Dec-2025 00:00:40 Europe/Paris] PHP Warning:  include(app/views/admin/partials/flash-messages.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\orders.php on line 30
+[11-Dec-2025 00:00:40 Europe/Paris] PHP Warning:  include(): Failed opening 'app/views/admin/partials/flash-messages.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\orders.php on line 30
+[11-Dec-2025 00:00:43 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[11-Dec-2025 00:00:43 Europe/Paris] PHP Warning:  include(app/views/admin/partials/header.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\orders.php on line 11
+[11-Dec-2025 00:00:43 Europe/Paris] PHP Warning:  include(): Failed opening 'app/views/admin/partials/header.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\orders.php on line 11
+[11-Dec-2025 00:00:43 Europe/Paris] PHP Warning:  include(app/views/admin/partials/sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\orders.php on line 14
+[11-Dec-2025 00:00:43 Europe/Paris] PHP Warning:  include(): Failed opening 'app/views/admin/partials/sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\orders.php on line 14
+[11-Dec-2025 00:00:43 Europe/Paris] PHP Warning:  Undefined variable $totalOrders in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\orders.php on line 20
+[11-Dec-2025 00:00:43 Europe/Paris] PHP Warning:  include(app/views/admin/partials/flash-messages.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\orders.php on line 30
+[11-Dec-2025 00:00:43 Europe/Paris] PHP Warning:  include(): Failed opening 'app/views/admin/partials/flash-messages.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\orders.php on line 30
+[11-Dec-2025 00:03:35 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[11-Dec-2025 00:03:35 Europe/Paris] PHP Fatal error:  Uncaught Error: Using $this when not in object context in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php:27
+Stack trace:
+#0 C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\orders.php(18): include()
+#1 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(332): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(300): displayView('admin/orders', Array, NULL)
+#3 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(191): routeRequest('admin/orders', 'GET', Array, NULL)
+#4 {main}
+  thrown in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php on line 27
+[11-Dec-2025 00:03:45 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[11-Dec-2025 00:03:45 Europe/Paris] PHP Fatal error:  Uncaught Error: Using $this when not in object context in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php:27
+Stack trace:
+#0 C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\orders.php(18): include()
+#1 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(332): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(300): displayView('admin/orders', Array, NULL)
+#3 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(191): routeRequest('admin/orders', 'GET', Array, NULL)
+#4 {main}
+  thrown in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php on line 27
+[11-Dec-2025 00:03:46 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[11-Dec-2025 00:03:46 Europe/Paris] PHP Fatal error:  Uncaught Error: Using $this when not in object context in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php:27
+Stack trace:
+#0 C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\orders.php(18): include()
+#1 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(332): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(300): displayView('admin/orders', Array, NULL)
+#3 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(191): routeRequest('admin/orders', 'GET', Array, NULL)
+#4 {main}
+  thrown in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php on line 27
+[11-Dec-2025 00:03:49 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[11-Dec-2025 00:03:49 Europe/Paris] PHP Fatal error:  Uncaught Error: Using $this when not in object context in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php:27
+Stack trace:
+#0 C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\dashboard.php(16): include()
+#1 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(332): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(300): displayView('admin/dashboard', Array, NULL)
+#3 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(191): routeRequest('admin/dashboard', 'GET', Array, NULL)
+#4 {main}
+  thrown in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php on line 27
+[11-Dec-2025 00:03:51 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[11-Dec-2025 00:03:51 Europe/Paris] PHP Fatal error:  Uncaught Error: Using $this when not in object context in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php:27
+Stack trace:
+#0 C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\orders.php(18): include()
+#1 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(332): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(300): displayView('admin/orders', Array, NULL)
+#3 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(191): routeRequest('admin/orders', 'GET', Array, NULL)
+#4 {main}
+  thrown in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php on line 27
+[11-Dec-2025 00:04:02 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[11-Dec-2025 00:04:02 Europe/Paris] PHP Fatal error:  Uncaught Error: Using $this when not in object context in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php:27
+Stack trace:
+#0 C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\dashboard.php(16): include()
+#1 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(332): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(300): displayView('admin/dashboard', Array, NULL)
+#3 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(191): routeRequest('admin/dashboard', 'GET', Array, NULL)
+#4 {main}
+  thrown in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php on line 27
+[11-Dec-2025 00:05:34 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[11-Dec-2025 00:05:34 Europe/Paris] PHP Fatal error:  Uncaught Error: Using $this when not in object context in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php:27
+Stack trace:
+#0 C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\orders.php(18): include()
+#1 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(332): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(300): displayView('admin/orders', Array, NULL)
+#3 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(191): routeRequest('admin/orders', 'GET', Array, NULL)
+#4 {main}
+  thrown in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php on line 27
+[11-Dec-2025 00:05:57 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[11-Dec-2025 00:05:57 Europe/Paris] PHP Fatal error:  Uncaught Error: Using $this when not in object context in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php:27
+Stack trace:
+#0 C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\dashboard.php(16): include()
+#1 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(332): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(300): displayView('admin/dashboard', Array, NULL)
+#3 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(191): routeRequest('admin/dashboard', 'GET', Array, NULL)
+#4 {main}
+  thrown in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php on line 27
+[11-Dec-2025 00:07:04 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[11-Dec-2025 00:07:04 Europe/Paris] PHP Fatal error:  Uncaught Error: Using $this when not in object context in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php:27
+Stack trace:
+#0 C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\orders.php(18): include()
+#1 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(332): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(300): displayView('admin/orders', Array, NULL)
+#3 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(191): routeRequest('admin/orders', 'GET', Array, NULL)
+#4 {main}
+  thrown in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php on line 27
+[11-Dec-2025 00:07:24 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[11-Dec-2025 00:07:24 Europe/Paris] PHP Fatal error:  Uncaught Error: Using $this when not in object context in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php:27
+Stack trace:
+#0 C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\dashboard.php(16): include()
+#1 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(332): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(300): displayView('admin/dashboard', Array, NULL)
+#3 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(191): routeRequest('admin/dashboard', 'GET', Array, NULL)
+#4 {main}
+  thrown in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php on line 27
+[11-Dec-2025 00:07:26 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[11-Dec-2025 00:07:26 Europe/Paris] PHP Fatal error:  Uncaught Error: Using $this when not in object context in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php:27
+Stack trace:
+#0 C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\orders.php(18): include()
+#1 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(332): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(300): displayView('admin/orders', Array, NULL)
+#3 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(191): routeRequest('admin/orders', 'GET', Array, NULL)
+#4 {main}
+  thrown in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php on line 27
+[11-Dec-2025 00:07:29 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[11-Dec-2025 00:07:29 Europe/Paris] PHP Fatal error:  Uncaught Error: Using $this when not in object context in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php:27
+Stack trace:
+#0 C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\dashboard.php(16): include()
+#1 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(332): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(300): displayView('admin/dashboard', Array, NULL)
+#3 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(191): routeRequest('admin/dashboard', 'GET', Array, NULL)
+#4 {main}
+  thrown in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php on line 27
+[11-Dec-2025 00:13:32 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[11-Dec-2025 00:13:32 Europe/Paris] PHP Fatal error:  Uncaught Error: Using $this when not in object context in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php:27
+Stack trace:
+#0 C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\dashboard.php(21): include()
+#1 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(332): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(300): displayView('admin/dashboard', Array, NULL)
+#3 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(191): routeRequest('admin/dashboard', 'GET', Array, NULL)
+#4 {main}
+  thrown in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php on line 27
+[11-Dec-2025 00:13:33 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[11-Dec-2025 00:13:33 Europe/Paris] PHP Fatal error:  Uncaught Error: Using $this when not in object context in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php:27
+Stack trace:
+#0 C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\dashboard.php(21): include()
+#1 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(332): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(300): displayView('admin/dashboard', Array, NULL)
+#3 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(191): routeRequest('admin/dashboard', 'GET', Array, NULL)
+#4 {main}
+  thrown in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php on line 27
+[11-Dec-2025 00:13:35 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[11-Dec-2025 00:13:35 Europe/Paris] PHP Fatal error:  Uncaught Error: Using $this when not in object context in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php:27
+Stack trace:
+#0 C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\dashboard.php(21): include()
+#1 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(332): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(300): displayView('admin/dashboard', Array, NULL)
+#3 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(191): routeRequest('admin/dashboard', 'GET', Array, NULL)
+#4 {main}
+  thrown in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php on line 27
+[11-Dec-2025 00:13:36 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[11-Dec-2025 00:13:36 Europe/Paris] PHP Fatal error:  Uncaught Error: Using $this when not in object context in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php:27
+Stack trace:
+#0 C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\orders.php(18): include()
+#1 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(332): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(300): displayView('admin/orders', Array, NULL)
+#3 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(191): routeRequest('admin/orders', 'GET', Array, NULL)
+#4 {main}
+  thrown in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php on line 27
+[11-Dec-2025 00:13:39 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[11-Dec-2025 00:13:39 Europe/Paris] PHP Fatal error:  Uncaught Error: Using $this when not in object context in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php:27
+Stack trace:
+#0 C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\dashboard.php(21): include()
+#1 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(332): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(300): displayView('admin/dashboard', Array, NULL)
+#3 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(191): routeRequest('admin/dashboard', 'GET', Array, NULL)
+#4 {main}
+  thrown in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php on line 27
+[11-Dec-2025 00:13:50 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[11-Dec-2025 00:13:50 Europe/Paris] PHP Fatal error:  Uncaught Error: Using $this when not in object context in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php:27
+Stack trace:
+#0 C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\orders.php(18): include()
+#1 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(332): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(300): displayView('admin/orders', Array, NULL)
+#3 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(191): routeRequest('admin/orders', 'GET', Array, NULL)
+#4 {main}
+  thrown in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php on line 27
+[11-Dec-2025 00:14:38 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[11-Dec-2025 00:14:38 Europe/Paris] PHP Fatal error:  Uncaught Error: Using $this when not in object context in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php:27
+Stack trace:
+#0 C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\dashboard.php(21): include()
+#1 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(332): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(300): displayView('admin/dashboard', Array, NULL)
+#3 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(191): routeRequest('admin/dashboard', 'GET', Array, NULL)
+#4 {main}
+  thrown in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php on line 27
+[11-Dec-2025 00:14:48 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[11-Dec-2025 00:14:48 Europe/Paris] PHP Fatal error:  Uncaught Error: Using $this when not in object context in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php:27
+Stack trace:
+#0 C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\dashboard.php(21): include()
+#1 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(332): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(300): displayView('admin/dashboard', Array, NULL)
+#3 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(191): routeRequest('admin/dashboard', 'GET', Array, NULL)
+#4 {main}
+  thrown in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php on line 27
+[11-Dec-2025 00:14:55 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[11-Dec-2025 00:14:59 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[11-Dec-2025 00:25:48 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[11-Dec-2025 00:26:14 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[11-Dec-2025 00:26:50 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[11-Dec-2025 00:27:29 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[11-Dec-2025 00:27:29 Europe/Paris] PHP Fatal error:  Uncaught Error: Using $this when not in object context in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php:27
+Stack trace:
+#0 C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\dashboard.php(111): include()
+#1 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(332): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(300): displayView('admin/dashboard', Array, NULL)
+#3 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(191): routeRequest('admin/dashboard', 'GET', Array, NULL)
+#4 {main}
+  thrown in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php on line 27
+[11-Dec-2025 00:27:34 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[11-Dec-2025 00:27:34 Europe/Paris] PHP Fatal error:  Uncaught Error: Using $this when not in object context in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php:27
+Stack trace:
+#0 C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\orders.php(18): include()
+#1 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(332): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(300): displayView('admin/orders', Array, NULL)
+#3 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(191): routeRequest('admin/orders', 'GET', Array, NULL)
+#4 {main}
+  thrown in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php on line 27
+[11-Dec-2025 00:28:07 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[11-Dec-2025 00:28:07 Europe/Paris] PHP Fatal error:  Uncaught Error: Using $this when not in object context in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php:27
+Stack trace:
+#0 C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\orders.php(18): include()
+#1 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(332): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(300): displayView('admin/orders', Array, NULL)
+#3 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(191): routeRequest('admin/orders', 'GET', Array, NULL)
+#4 {main}
+  thrown in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php on line 27
+[11-Dec-2025 00:28:18 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[11-Dec-2025 00:28:18 Europe/Paris] PHP Fatal error:  Uncaught Error: Using $this when not in object context in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php:27
+Stack trace:
+#0 C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\dashboard.php(111): include()
+#1 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(332): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(300): displayView('admin/dashboard', Array, NULL)
+#3 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(191): routeRequest('admin/dashboard', 'GET', Array, NULL)
+#4 {main}
+  thrown in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php on line 27
+[11-Dec-2025 00:28:31 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[11-Dec-2025 00:28:31 Europe/Paris] PHP Fatal error:  Uncaught Error: Using $this when not in object context in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php:27
+Stack trace:
+#0 C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\orders.php(18): include()
+#1 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(332): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(300): displayView('admin/orders', Array, NULL)
+#3 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(191): routeRequest('admin/orders', 'GET', Array, NULL)
+#4 {main}
+  thrown in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php on line 27
+[11-Dec-2025 00:34:47 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[11-Dec-2025 00:34:47 Europe/Paris] PHP Fatal error:  Uncaught Error: Using $this when not in object context in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php:27
+Stack trace:
+#0 C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\orders.php(18): include()
+#1 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(332): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(300): displayView('admin/orders', Array, NULL)
+#3 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(191): routeRequest('admin/orders', 'GET', Array, NULL)
+#4 {main}
+  thrown in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php on line 27
+[11-Dec-2025 00:34:54 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[11-Dec-2025 00:34:54 Europe/Paris] PHP Fatal error:  Uncaught Error: Using $this when not in object context in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php:27
+Stack trace:
+#0 C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\orders.php(18): include()
+#1 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(332): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(300): displayView('admin/orders', Array, NULL)
+#3 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(191): routeRequest('admin/orders', 'GET', Array, NULL)
+#4 {main}
+  thrown in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php on line 27
+[11-Dec-2025 01:03:13 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[11-Dec-2025 01:03:13 Europe/Paris] PHP Fatal error:  Uncaught Error: Using $this when not in object context in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php:27
+Stack trace:
+#0 C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\orders.php(67): include()
+#1 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(332): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(300): displayView('admin/orders', Array, NULL)
+#3 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(191): routeRequest('admin/orders', 'GET', Array, NULL)
+#4 {main}
+  thrown in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php on line 27
+[11-Dec-2025 01:11:17 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[11-Dec-2025 01:11:17 Europe/Paris] PHP Warning:  include(C:\xampp\htdocs\teferet-cosmetiques\app\views\admin/../partials/header.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 14
+[11-Dec-2025 01:11:17 Europe/Paris] PHP Warning:  include(): Failed opening 'C:\xampp\htdocs\teferet-cosmetiques\app\views\admin/../partials/header.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 14
+[11-Dec-2025 01:11:17 Europe/Paris] PHP Warning:  include(C:\xampp\htdocs\teferet-cosmetiques\app\views\admin/../partials/sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 18
+[11-Dec-2025 01:11:17 Europe/Paris] PHP Warning:  include(): Failed opening 'C:\xampp\htdocs\teferet-cosmetiques\app\views\admin/../partials/sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 18
+[11-Dec-2025 01:11:17 Europe/Paris] PHP Warning:  include(C:\xampp\htdocs\teferet-cosmetiques\app\views\admin/../partials/flash-messages.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 34
+[11-Dec-2025 01:11:17 Europe/Paris] PHP Warning:  include(): Failed opening 'C:\xampp\htdocs\teferet-cosmetiques\app\views\admin/../partials/flash-messages.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 34
+[11-Dec-2025 01:11:17 Europe/Paris] PHP Warning:  Undefined variable $currentPage in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 144
+[11-Dec-2025 01:11:17 Europe/Paris] PHP Warning:  Undefined variable $currentPage in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 145
+[11-Dec-2025 01:11:17 Europe/Paris] PHP Warning:  Undefined variable $search in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 145
+[11-Dec-2025 01:11:17 Europe/Paris] PHP Warning:  Undefined variable $currentPage in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 148
+[11-Dec-2025 01:11:17 Europe/Paris] PHP Warning:  Undefined variable $currentPage in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 151
+[11-Dec-2025 01:11:17 Europe/Paris] PHP Warning:  Undefined variable $search in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 151
+[11-Dec-2025 01:12:57 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[11-Dec-2025 01:12:57 Europe/Paris] PHP Fatal error:  Uncaught Error: Using $this when not in object context in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php:27
+Stack trace:
+#0 C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php(17): include()
+#1 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(332): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(300): displayView('admin/products', Array, NULL)
+#3 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(191): routeRequest('admin/products', 'GET', Array, NULL)
+#4 {main}
+  thrown in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php on line 27
+[11-Dec-2025 01:13:43 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[11-Dec-2025 01:13:43 Europe/Paris] PHP Fatal error:  Uncaught Error: Using $this when not in object context in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php:27
+Stack trace:
+#0 C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php(17): include()
+#1 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(332): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(300): displayView('admin/products', Array, NULL)
+#3 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(191): routeRequest('admin/products', 'GET', Array, NULL)
+#4 {main}
+  thrown in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php on line 27
+[11-Dec-2025 01:14:17 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[11-Dec-2025 01:14:17 Europe/Paris] PHP Fatal error:  Uncaught Error: Using $this when not in object context in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php:27
+Stack trace:
+#0 C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\statistics.php(32): include()
+#1 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(332): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(300): displayView('admin/statistic...', Array, NULL)
+#3 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(191): routeRequest('admin/statistic...', 'GET', Array, NULL)
+#4 {main}
+  thrown in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php on line 27
+[11-Dec-2025 01:16:33 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[11-Dec-2025 01:16:33 Europe/Paris] PHP Fatal error:  Uncaught Error: Using $this when not in object context in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php:27
+Stack trace:
+#0 C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\statistics.php(32): include()
+#1 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(332): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(300): displayView('admin/statistic...', Array, NULL)
+#3 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(191): routeRequest('admin/statistic...', 'GET', Array, NULL)
+#4 {main}
+  thrown in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php on line 27
+[11-Dec-2025 22:00:30 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[11-Dec-2025 22:00:30 Europe/Paris] PHP Fatal error:  Uncaught Error: Using $this when not in object context in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php:27
+Stack trace:
+#0 C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\statistics.php(32): include()
+#1 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(332): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(300): displayView('admin/statistic...', Array, NULL)
+#3 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(191): routeRequest('admin/statistic...', 'GET', Array, NULL)
+#4 {main}
+  thrown in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php on line 27
+[11-Dec-2025 22:00:32 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[11-Dec-2025 22:00:32 Europe/Paris] PHP Fatal error:  Uncaught Error: Using $this when not in object context in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php:27
+Stack trace:
+#0 C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\statistics.php(32): include()
+#1 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(332): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(300): displayView('admin/statistic...', Array, NULL)
+#3 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(191): routeRequest('admin/statistic...', 'GET', Array, NULL)
+#4 {main}
+  thrown in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php on line 27
+[11-Dec-2025 22:01:34 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[11-Dec-2025 22:01:34 Europe/Paris] PHP Fatal error:  Uncaught Error: Using $this when not in object context in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php:27
+Stack trace:
+#0 C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php(17): include()
+#1 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(332): include('C:\\xampp\\htdocs...')
+#2 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(300): displayView('admin/products', Array, NULL)
+#3 C:\xampp\htdocs\teferet-cosmetiques\public\index.php(191): routeRequest('admin/products', 'GET', Array, NULL)
+#4 {main}
+  thrown in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\partials\sidebar.php on line 27
+[14-Dec-2025 17:53:06 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[14-Dec-2025 17:53:06 Europe/Paris] PHP Warning:  include(C:\xampp\htdocs\teferet-cosmetiques\app\views\admin/../partials/flash-messages.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 32
+[14-Dec-2025 17:53:06 Europe/Paris] PHP Warning:  include(): Failed opening 'C:\xampp\htdocs\teferet-cosmetiques\app\views\admin/../partials/flash-messages.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 32
+[14-Dec-2025 17:53:06 Europe/Paris] PHP Warning:  Undefined variable $currentPage in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 142
+[14-Dec-2025 17:53:06 Europe/Paris] PHP Warning:  Undefined variable $currentPage in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 143
+[14-Dec-2025 17:53:06 Europe/Paris] PHP Warning:  Undefined variable $search in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 143
+[14-Dec-2025 17:53:06 Europe/Paris] PHP Warning:  Undefined variable $currentPage in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 146
+[14-Dec-2025 17:53:06 Europe/Paris] PHP Warning:  Undefined variable $currentPage in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 149
+[14-Dec-2025 17:53:06 Europe/Paris] PHP Warning:  Undefined variable $search in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 149
+[14-Dec-2025 17:55:06 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[14-Dec-2025 17:55:06 Europe/Paris] PHP Warning:  Undefined variable $currentPage in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 142
+[14-Dec-2025 17:55:06 Europe/Paris] PHP Warning:  Undefined variable $currentPage in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 143
+[14-Dec-2025 17:55:06 Europe/Paris] PHP Warning:  Undefined variable $search in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 143
+[14-Dec-2025 17:55:06 Europe/Paris] PHP Warning:  Undefined variable $currentPage in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 146
+[14-Dec-2025 17:55:06 Europe/Paris] PHP Warning:  Undefined variable $currentPage in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 149
+[14-Dec-2025 17:55:06 Europe/Paris] PHP Warning:  Undefined variable $search in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 149
+[14-Dec-2025 17:57:14 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[14-Dec-2025 17:57:38 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[14-Dec-2025 17:57:38 Europe/Paris] PHP Warning:  Undefined variable $currentPage in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 142
+[14-Dec-2025 17:57:38 Europe/Paris] PHP Warning:  Undefined variable $currentPage in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 143
+[14-Dec-2025 17:57:38 Europe/Paris] PHP Warning:  Undefined variable $search in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 143
+[14-Dec-2025 17:57:38 Europe/Paris] PHP Warning:  Undefined variable $currentPage in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 146
+[14-Dec-2025 17:57:38 Europe/Paris] PHP Warning:  Undefined variable $currentPage in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 149
+[14-Dec-2025 17:57:38 Europe/Paris] PHP Warning:  Undefined variable $search in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 149
+[14-Dec-2025 17:57:41 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[14-Dec-2025 17:57:41 Europe/Paris] PHP Warning:  Undefined variable $currentPage in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 142
+[14-Dec-2025 17:57:41 Europe/Paris] PHP Warning:  Undefined variable $currentPage in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 143
+[14-Dec-2025 17:57:41 Europe/Paris] PHP Warning:  Undefined variable $search in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 143
+[14-Dec-2025 17:57:41 Europe/Paris] PHP Warning:  Undefined variable $currentPage in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 146
+[14-Dec-2025 17:57:41 Europe/Paris] PHP Warning:  Undefined variable $currentPage in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 149
+[14-Dec-2025 17:57:41 Europe/Paris] PHP Warning:  Undefined variable $search in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 149
+[14-Dec-2025 17:57:44 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[14-Dec-2025 17:57:47 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[14-Dec-2025 17:57:47 Europe/Paris] PHP Warning:  Undefined variable $currentPage in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 142
+[14-Dec-2025 17:57:47 Europe/Paris] PHP Warning:  Undefined variable $currentPage in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 143
+[14-Dec-2025 17:57:47 Europe/Paris] PHP Warning:  Undefined variable $search in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 143
+[14-Dec-2025 17:57:47 Europe/Paris] PHP Warning:  Undefined variable $currentPage in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 146
+[14-Dec-2025 17:57:47 Europe/Paris] PHP Warning:  Undefined variable $currentPage in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 149
+[14-Dec-2025 17:57:47 Europe/Paris] PHP Warning:  Undefined variable $search in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 149
+[14-Dec-2025 17:57:52 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[14-Dec-2025 17:57:54 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[14-Dec-2025 17:57:54 Europe/Paris] PHP Warning:  Undefined variable $currentPage in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 142
+[14-Dec-2025 17:57:54 Europe/Paris] PHP Warning:  Undefined variable $currentPage in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 143
+[14-Dec-2025 17:57:54 Europe/Paris] PHP Warning:  Undefined variable $search in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 143
+[14-Dec-2025 17:57:54 Europe/Paris] PHP Warning:  Undefined variable $currentPage in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 146
+[14-Dec-2025 17:57:54 Europe/Paris] PHP Warning:  Undefined variable $currentPage in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 149
+[14-Dec-2025 17:57:54 Europe/Paris] PHP Warning:  Undefined variable $search in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 149
+[14-Dec-2025 17:58:50 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[14-Dec-2025 17:58:50 Europe/Paris] PHP Warning:  Undefined variable $monthlyRevenue in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\statistics.php on line 122
+[14-Dec-2025 17:58:50 Europe/Paris] PHP Warning:  Undefined variable $bestSellers in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\statistics.php on line 123
+[14-Dec-2025 17:59:09 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[14-Dec-2025 17:59:20 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[14-Dec-2025 17:59:20 Europe/Paris] PHP Warning:  Undefined variable $monthlyRevenue in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\statistics.php on line 122
+[14-Dec-2025 17:59:20 Europe/Paris] PHP Warning:  Undefined variable $bestSellers in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\statistics.php on line 123
+[14-Dec-2025 17:59:26 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[14-Dec-2025 17:59:31 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[14-Dec-2025 18:12:04 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[14-Dec-2025 18:12:04 Europe/Paris] PHP Warning:  Undefined variable $monthlyRevenue in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\statistics.php on line 122
+[14-Dec-2025 18:12:04 Europe/Paris] PHP Warning:  Undefined variable $bestSellers in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\statistics.php on line 123
+[14-Dec-2025 18:12:08 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[14-Dec-2025 18:12:10 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[14-Dec-2025 18:12:10 Europe/Paris] PHP Warning:  Undefined variable $monthlyRevenue in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\statistics.php on line 122
+[14-Dec-2025 18:12:10 Europe/Paris] PHP Warning:  Undefined variable $bestSellers in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\statistics.php on line 123
+[14-Dec-2025 18:12:14 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[14-Dec-2025 18:12:14 Europe/Paris] PHP Warning:  Undefined variable $currentPage in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 142
+[14-Dec-2025 18:12:14 Europe/Paris] PHP Warning:  Undefined variable $currentPage in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 143
+[14-Dec-2025 18:12:14 Europe/Paris] PHP Warning:  Undefined variable $search in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 143
+[14-Dec-2025 18:12:14 Europe/Paris] PHP Warning:  Undefined variable $currentPage in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 146
+[14-Dec-2025 18:12:14 Europe/Paris] PHP Warning:  Undefined variable $currentPage in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 149
+[14-Dec-2025 18:12:14 Europe/Paris] PHP Warning:  Undefined variable $search in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\products.php on line 149
+[14-Dec-2025 18:12:23 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[14-Dec-2025 18:12:31 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[14-Dec-2025 18:12:37 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[14-Dec-2025 18:12:44 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[14-Dec-2025 18:12:47 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[14-Dec-2025 18:12:49 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[14-Dec-2025 18:12:56 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[14-Dec-2025 18:13:04 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[14-Dec-2025 18:13:29 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[14-Dec-2025 18:54:16 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[14-Dec-2025 18:54:21 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[14-Dec-2025 18:54:23 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[14-Dec-2025 18:54:29 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[14-Dec-2025 18:54:32 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 10:14:05 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 10:57:52 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 10:58:02 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 10:58:05 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 10:58:07 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 10:58:22 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 10:58:49 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 10:59:27 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 10:59:38 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 10:59:38 Europe/Paris] PHP Warning:  Undefined variable $monthlyRevenue in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\statistics.php on line 122
+[15-Dec-2025 10:59:38 Europe/Paris] PHP Warning:  Undefined variable $bestSellers in C:\xampp\htdocs\teferet-cosmetiques\app\views\admin\statistics.php on line 123
+[15-Dec-2025 11:05:24 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:08:09 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:11:21 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:11:25 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:11:27 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:11:34 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:12:11 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:13:57 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:17:11 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:17:13 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:17:15 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:19:48 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:19:53 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:19:58 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:20:12 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:25:17 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:25:19 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:25:20 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:25:21 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:25:25 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:25:30 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:25:31 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:25:53 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:25:54 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:25:56 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:25:57 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:25:58 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:26:02 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:33:32 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:33:50 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:34:53 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:35:02 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:35:04 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:35:11 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:35:17 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:35:22 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:35:24 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:35:26 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:37:46 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:38:53 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:39:24 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:39:38 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:41:39 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:41:56 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:42:02 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:42:04 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:42:07 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:42:15 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:42:17 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:48:20 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:52:41 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:52:44 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:54:52 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:54:55 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:57:50 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:58:06 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 11:58:09 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 12:08:24 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 12:08:36 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 12:08:40 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 12:15:58 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 12:16:00 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 12:16:11 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 12:16:24 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 12:16:29 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 12:16:30 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 12:27:38 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 12:27:43 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 12:27:56 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 12:28:01 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 12:28:07 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 14:53:52 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 14:56:49 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 14:57:03 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 14:57:12 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 14:57:15 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 14:58:35 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 14:58:39 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 14:58:47 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 14:58:50 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 14:59:01 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 14:59:05 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 14:59:07 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 14:59:15 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 14:59:17 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 15:00:09 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 15:00:12 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 15:02:30 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 15:02:35 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 15:03:07 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 15:03:09 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 15:24:06 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 15:24:17 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 15:24:28 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 15:24:30 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 15:24:35 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 15:24:38 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 15:24:42 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 15:30:46 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 15:30:46 Europe/Paris] PHP Warning:  include(C:\xampp\htdocs\teferet-cosmetiques\app\views\products/../../admin/partials/header.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\teferet-cosmetiques\app\views\products\create.php on line 17
+[15-Dec-2025 15:30:46 Europe/Paris] PHP Warning:  include(): Failed opening 'C:\xampp\htdocs\teferet-cosmetiques\app\views\products/../../admin/partials/header.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\teferet-cosmetiques\app\views\products\create.php on line 17
+[15-Dec-2025 15:30:46 Europe/Paris] PHP Warning:  include(C:\xampp\htdocs\teferet-cosmetiques\app\views\products/../../admin/partials/sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\teferet-cosmetiques\app\views\products\create.php on line 19
+[15-Dec-2025 15:30:46 Europe/Paris] PHP Warning:  include(): Failed opening 'C:\xampp\htdocs\teferet-cosmetiques\app\views\products/../../admin/partials/sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\teferet-cosmetiques\app\views\products\create.php on line 19
+[15-Dec-2025 15:32:08 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 15:32:08 Europe/Paris] PHP Warning:  include(C:\xampp\htdocs\teferet-cosmetiques\app\views\productspartials/header.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\teferet-cosmetiques\app\views\products\create.php on line 17
+[15-Dec-2025 15:32:08 Europe/Paris] PHP Warning:  include(): Failed opening 'C:\xampp\htdocs\teferet-cosmetiques\app\views\productspartials/header.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\teferet-cosmetiques\app\views\products\create.php on line 17
+[15-Dec-2025 15:32:08 Europe/Paris] PHP Warning:  include(C:\xampp\htdocs\teferet-cosmetiques\app\views\productspartials/sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\teferet-cosmetiques\app\views\products\create.php on line 19
+[15-Dec-2025 15:32:08 Europe/Paris] PHP Warning:  include(): Failed opening 'C:\xampp\htdocs\teferet-cosmetiques\app\views\productspartials/sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\teferet-cosmetiques\app\views\products\create.php on line 19
+[15-Dec-2025 15:32:28 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 15:32:28 Europe/Paris] PHP Warning:  include(C:\xampp\htdocs\teferet-cosmetiques\app\views\products/partials/header.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\teferet-cosmetiques\app\views\products\create.php on line 17
+[15-Dec-2025 15:32:28 Europe/Paris] PHP Warning:  include(): Failed opening 'C:\xampp\htdocs\teferet-cosmetiques\app\views\products/partials/header.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\teferet-cosmetiques\app\views\products\create.php on line 17
+[15-Dec-2025 15:32:28 Europe/Paris] PHP Warning:  include(C:\xampp\htdocs\teferet-cosmetiques\app\views\products/partials/sidebar.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\teferet-cosmetiques\app\views\products\create.php on line 19
+[15-Dec-2025 15:32:28 Europe/Paris] PHP Warning:  include(): Failed opening 'C:\xampp\htdocs\teferet-cosmetiques\app\views\products/partials/sidebar.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\teferet-cosmetiques\app\views\products\create.php on line 19
+[15-Dec-2025 15:39:05 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 15:39:05 Europe/Paris] PHP Warning:  include(C:\xampp\htdocs\teferet-cosmetiques\app\views\products/../../admin/partials/flash-messages.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\teferet-cosmetiques\app\views\products\create.php on line 27
+[15-Dec-2025 15:39:05 Europe/Paris] PHP Warning:  include(): Failed opening 'C:\xampp\htdocs\teferet-cosmetiques\app\views\products/../../admin/partials/flash-messages.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\teferet-cosmetiques\app\views\products\create.php on line 27
+[15-Dec-2025 15:40:54 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 15:45:59 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 16:02:19 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 16:06:55 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 16:17:04 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 16:19:25 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 16:19:38 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 16:19:42 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 16:20:31 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 16:20:38 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 16:23:17 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 16:23:20 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 16:24:28 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 16:24:28 Europe/Paris] PHP Warning:  include(C:\xampp\htdocs\teferet-cosmetiques\app\views\users/../../admin/partials/flash-messages.php): Failed to open stream: No such file or directory in C:\xampp\htdocs\teferet-cosmetiques\app\views\users\create.php on line 33
+[15-Dec-2025 16:24:28 Europe/Paris] PHP Warning:  include(): Failed opening 'C:\xampp\htdocs\teferet-cosmetiques\app\views\users/../../admin/partials/flash-messages.php' for inclusion (include_path='C:\xampp\php\PEAR') in C:\xampp\htdocs\teferet-cosmetiques\app\views\users\create.php on line 33
+[15-Dec-2025 16:25:12 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 16:26:21 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 16:26:32 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 16:27:04 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 16:27:08 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 16:39:47 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 16:39:54 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 16:39:57 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 16:40:01 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 16:40:40 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 16:40:48 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 16:40:52 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 17:32:44 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 18:04:55 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 18:05:05 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 18:05:17 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 18:05:35 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 18:05:43 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 18:06:21 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 18:06:28 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 18:07:43 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 18:07:46 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 18:07:47 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 18:08:01 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 18:08:31 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[15-Dec-2025 18:09:22 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[16-Dec-2025 06:26:36 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[16-Dec-2025 06:27:24 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[16-Dec-2025 06:40:57 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[16-Dec-2025 06:43:17 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[16-Dec-2025 06:43:28 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[16-Dec-2025 06:46:11 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[16-Dec-2025 06:46:18 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[16-Dec-2025 06:55:18 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[16-Dec-2025 06:55:27 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[16-Dec-2025 06:55:53 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[16-Dec-2025 06:55:58 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[16-Dec-2025 06:56:00 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[16-Dec-2025 06:56:16 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[16-Dec-2025 07:22:07 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[16-Dec-2025 07:22:31 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[16-Dec-2025 07:59:04 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[16-Dec-2025 07:59:31 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[16-Dec-2025 07:59:59 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34
+[20-Dec-2025 00:29:59 Europe/Paris] [ERROR] Erreur contrôleur: SQLSTATE[HY000] [1045] Access denied for user 'admin321'@'localhost' (using password: YES) in C:\xampp\htdocs\teferet-cosmetiques\app\models\BaseModel.php:34

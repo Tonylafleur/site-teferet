@@ -1,0 +1,75 @@
+{
+    "name": "teferet/cosmetiques",
+    "description": "Plateforme e-commerce Teferet Cosmétiques - Vente de produits cosmétiques en ligne sécurisée",
+    "type": "project",
+    "keywords": ["ecommerce", "cosmetiques", "beaute", "php", "mvc", "teferet"],
+    "homepage": "https://teferetcosmetics.com",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Équipe Teferet",
+            "email": "dev@teferet.com",
+            "homepage": "https://teferetcosmetics.com",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.0",
+        "ext-pdo": "*",
+        "ext-json": "*",
+        "ext-gd": "*",
+        "ext-mbstring": "*",
+        "ext-openssl": "*",
+        "monolog/monolog": "^2.8",
+        "intervention/image": "^2.7",
+        "ramsey/uuid": "^4.7",
+        "vlucas/phpdotenv": "^5.5",
+        "nesbot/carbon": "^2.66"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.5",
+        "fakerphp/faker": "^1.21",
+        "squizlabs/php_codesniffer": "^3.7"
+    },
+    "autoload": {
+        "psr-4": {
+            "Teferet\\": "app/",
+            "Teferet\\Controllers\\": "app/controllers/",
+            "Teferet\\Models\\": "app/models/",
+            "Teferet\\Views\\": "app/views/",
+            "Teferet\\Middleware\\": "app/middleware/",
+            "Teferet\\Utils\\": "app/utils/"
+        },
+        "files": [
+            "app/helpers.php"
+        ]
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Teferet\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "post-install-cmd": [
+            "php -r \"if (!file_exists('.env') && file_exists('.env.example')) copy('.env.example', '.env');\"",
+            "php -r \"if (!file_exists('logs')) mkdir('logs', 0755, true);\"",
+            "php -r \"if (!file_exists('public/uploads')) mkdir('public/uploads', 0755, true);\"",
+            "php -r \"if (!file_exists('app/config')) mkdir('app/config', 0755, true);\""
+        ],
+        "post-update-cmd": [
+            "php -r \"if (!file_exists('.env') && file_exists('.env.example')) copy('.env.example', '.env');\""
+        ],
+        "test": "phpunit",
+        "check-style": "phpcs app/ tests/",
+        "fix-style": "phpcbf app/ tests/"
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true,
+        "process-timeout": 2000,
+        "platform-check": false
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
